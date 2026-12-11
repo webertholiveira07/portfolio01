@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weberth Oliveira | Creative Strategist</title>
+<meta name="claude:search" content="Portfolio website of a creative strategist for DTC, health and supplement brands. Visitors read his story, process and media buying results, and explore three winning video ads broken down by hook, angle, mechanism and a line-by-line invisible structure. Dark navy design with pink accents, like a personal landing page or creative portfolio.">
+<meta name="description" content="Weberth Oliveira, Creative Strategist for DTC, health and supplement brands. Media buyer turned creative strategist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0e24;--bg2:#10163a;--card:#141b45;--line:#26306a;
+  --text:#eef0ff;--muted:#a6acd6;--accent:#ff2e88;--accent2:#ff7ab6;--ok:#7cf2c4;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+.kicker{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:18px}
+.lead{color:var(--muted);max-width:720px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(10,14,36,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav .brand{font-family:"Space Grotesk";font-weight:700;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;font-size:15px}
+nav ul a{text-decoration:none;color:var(--muted)}
+nav ul a:hover{color:var(--text)}
+@media(max-width:720px){nav ul{display:none}}
+
+/* hero */
+.hero{padding:96px 0 80px;border-top:none;background:radial-gradient(900px 400px at 85% 0%,rgba(255,46,136,.18),transparent 70%)}
+.hero h1{font-size:clamp(40px,5.2vw,66px);white-space:nowrap;letter-spacing:-.02em}
+.hero .role{color:var(--accent);font-weight:600;font-size:clamp(18px,2.4vw,22px);margin:10px 0 18px}
+.hero .promise{display:inline-block;max-width:720px;font-size:clamp(18px,2.2vw,22px);font-weight:600;line-height:1.45;color:var(--accent2);background:rgba(255,46,136,.12);border:1px solid rgba(255,46,136,.35);border-radius:18px;padding:16px 24px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 46px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.btn:hover{filter:brightness(1.1)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+.phones{position:relative;display:block;height:500px;max-width:540px;width:100%;justify-self:end}
+.phone{position:absolute;width:39%;aspect-ratio:9/16;border-radius:26px;border:6px solid #1d2556;background:#000;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,46,136,.25);transition:translate .35s ease,scale .35s ease,box-shadow .35s ease}
+.phone img{width:100%;height:100%;object-fit:cover;display:block}
+.phone.p1{left:0;top:78px;rotate:-7deg}
+.phone.p2{left:30.5%;top:0;z-index:2;animation:float 5s ease-in-out infinite}
+.phone.p3{right:0;top:88px;rotate:7deg}
+.phone:hover{scale:1.05;z-index:3;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 2px rgba(255,46,136,.6)}
+.phone.p1:hover,.phone.p3:hover{translate:0 -12px}
+.phone.p2:hover{animation-play-state:paused}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.phones{justify-self:center;height:340px;max-width:340px;margin-top:10px}}
+@media(prefers-reduced-motion:reduce){.phone{transition:none}.phone.p2{animation:none}}
+@media(max-width:420px){.hero h1{white-space:normal}}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:720px}
+.stat b{display:block;font-family:"Space Grotesk";font-size:clamp(30px,4.5vw,44px);color:var(--accent)}
+.stat span{color:var(--muted);font-size:14px}
+@media(max-width:420px){.stats{grid-template-columns:1fr}}
+
+/* story */
+.story{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+.story .big{font-family:"Space Grotesk";font-size:clamp(24px,3vw,32px);font-weight:700}
+.story p+p{margin-top:14px}
+.story .text{color:var(--muted)}
+.story .text strong{color:var(--text)}
+@media(max-width:820px){.story{grid-template-columns:1fr;gap:20px}}
+
+/* cards */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g5{grid-template-columns:repeat(5,1fr)}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.g3{grid-template-columns:1fr}}
+@media(max-width:860px){.g5{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.g2,.g5{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15.5px}
+.step{border-top:3px solid var(--accent)}
+.step .n{color:var(--accent);font-weight:700;font-size:13px}
+.note{margin-top:18px;padding:14px 18px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:15px}
+
+/* work */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 34px}
+.chip{background:transparent;border:1px solid var(--line);color:var(--muted);padding:8px 16px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.ad{display:grid;grid-template-columns:300px 1fr;gap:28px;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:24px;margin-bottom:28px}
+@media(max-width:820px){.ad{grid-template-columns:1fr}}
+.ad video{width:100%;border-radius:14px;background:#000;max-height:560px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,46,136,.15);color:var(--accent2)}
+.ad h3{font-size:clamp(24px,3vw,30px);margin-bottom:4px}
+.ad .sub{color:var(--muted);font-size:15px;margin-bottom:16px}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:16px;flex-wrap:wrap}
+.tab{background:none;border:none;color:var(--muted);font:inherit;font-weight:600;font-size:15px;padding:10px 12px;cursor:pointer;border-bottom:2px solid transparent}
+.tab.on{color:var(--text);border-color:var(--accent)}
+.pane{display:none}
+.pane.on{display:block}
+.facts{display:grid;grid-template-columns:130px 1fr;gap:0;font-size:15.5px;border-bottom:1px solid var(--line)}
+.facts dt,.facts dd{padding:14px 0;border-top:1px solid var(--line)}
+.facts dt{color:#9aa1cf;font-weight:600;padding-right:16px}
+.facts dd{color:var(--text);line-height:1.55}
+@media(max-width:520px){.facts{grid-template-columns:1fr}.facts dt{padding-bottom:2px}.facts dd{border-top:none;padding-top:0}}
+.why{margin-top:18px}
+.why h4,.pane h4{font-family:"Space Grotesk";font-size:17px;margin:18px 0 8px}
+.why ul,.pane ul{padding-left:20px;color:var(--muted);font-size:15.5px}
+.why li,.pane li{margin-bottom:10px}
+.why li strong{color:var(--text)}
+.lines{max-height:520px;overflow:auto;padding-right:8px}
+.line{padding:10px 0;border-bottom:1px solid var(--line)}
+.line q{display:block;font-size:15.5px;color:var(--text)}
+.line q::before,.line q::after{content:""}
+.line .fn{color:var(--ok);font-size:14.5px;margin-top:3px}
+.line .fn::before{content:"→ "}
+.skel{display:flex;flex-direction:column;align-items:flex-start;gap:0;font-size:15px}
+.skel span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 12px}
+.skel i{color:var(--accent);font-style:normal;padding:2px 14px}
+ol.simple{padding-left:22px;font-size:16px}
+ol.simple li{margin-bottom:6px}
+.transcript{max-height:560px;overflow:auto;padding-right:10px}
+.transcript p{color:var(--text);font-size:15.5px;line-height:1.6;padding:10px 0;border-bottom:1px solid var(--line)}
+.transcript p:last-child{border-bottom:none}
+details{margin-top:4px}
+summary{cursor:pointer;color:var(--accent2);font-weight:600;font-size:15px;margin:6px 0}
+
+/* results */
+.res .meta{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 12px}
+.res .when{font-size:14px;color:var(--text);opacity:.85;margin:-2px 0 8px}
+.res .meta{gap:14px 22px}
+.res .meta div{font-size:13px;color:var(--muted)}
+.res .meta b{display:block;color:var(--accent2);font-size:clamp(22px,2.6vw,28px);font-family:"Space Grotesk";font-weight:700;line-height:1.15;margin-top:2px}
+.res a{color:var(--accent2);font-size:15px}
+
+/* contact */
+.contact{text-align:center}
+.contact .btns{justify-content:center}
+footer{padding:30px 0;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Weberth Oliveira</a>
+    <ul>
+      <li><a href="#story">Story</a></li>
+      <li><a href="#bring">What I bring</a></li>
+      <li><a href="#process">How I work</a></li>
+      <li><a href="#work">Ad breakdowns</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+  <div class="hero-grid">
+    <div class="hero-text">
+    <p class="kicker">Portfolio</p>
+    <h1>Weberth Oliveira</h1>
+    <p class="role">Creative Strategist</p>
+    <p class="promise">I find out what the customer wants to hear, then use the data to decide which ads are worth making.</p>
+    <div class="btns">
+      <a class="btn primary" href="#contact">Get in touch</a>
+      <a class="btn ghost" href="#work">See the work</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>5 years</b><span>In digital marketing: media buying, direct response copy and creative strategy</span></div>
+      <div class="stat"><b>$10M+</b><span>In revenue from projects I worked on for multiple 8-figure operations</span></div>    </div>
+    </div>
+    <a class="phones" href="#work" aria-label="See the ad breakdowns">
+      <span class="phone p1"><img src="videos/poster-sherek.jpg" alt="Women's health ad"></span>
+      <span class="phone p2"><img src="videos/poster-wl.jpg" alt="Weight loss ad"></span>
+      <span class="phone p3"><img src="videos/poster-skin.jpg" alt="Skincare ad"></span>
+    </a>
+  </div>
+  </div>
+</header>
+
+<section id="story">
+  <div class="wrap story">
+    <div>
+      <p class="kicker">My story</p>
+      <h2>From media buyer to creative strategist</h2>
+      <p class="big">I see both sides of an ad: the psychology behind the creative and the numbers behind the performance.</p>
+    </div>
+    <div class="text">
+      <p>I started my career as a <strong>media buyer</strong>, running campaigns on Meta, Google, YouTube, TikTok and Taboola. And I kept noticing the same thing: some ads worked way better than others. I wanted to know <em>why</em>.</p>
+      <p>That question led me into <strong>direct response copywriting</strong>. I wrote 20–30+ ads a week for US health and supplement offers, with 7–10 new concepts every week, plus the briefs for the editors.</p>
+      <p>Most recently, I worked as a <strong>Competitive Intelligence Analyst at Tiger Offers</strong>, a health supplement operation. My job was to find winning ads, figure out why they worked, and pull out the hooks, angles and structures we could use to build new ones.</p>
+      <p>Today I bring all of that together as a <strong>creative strategist</strong>: I research the market, study the customer, come up with new ideas, and use the data to decide what we test next.</p>
+    </div>
+  </div>
+</section>
+
+<section id="bring">
+  <div class="wrap">
+    <p class="kicker">What I bring</p>
+    <h2>Why work with me</h2>
+    <div class="grid g2" style="margin-top:26px">
+      <div class="card"><h3>A media buyer's eye on ROAS</h3><p>I've scaled a DTC brand at a 2.5–3.0 ROAS, so I write knowing how the ad will be judged: hook rate, hold rate, CTR, CPA and, above all, ROAS. Every concept is built to move a number, not to win awards.</p></div>
+      <div class="card"><h3>Research that finds angles</h3><p>Breaking down winning ads was my full-time job. I mine reviews, comments and competitor ads for the exact words customers use and the beliefs that stop them from buying.</p></div>
+      <div class="card"><h3>Volume without losing quality</h3><p>Batches of new concepts every week, each with 3–5 hooks, a full script and a brief that editors can produce on the first pass.</p></div>
+      <div class="card"><h3>AI-first workflow</h3><p>I use Claude every day with research and scripting systems I built myself, so I can test more ideas, faster.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <p class="kicker">How I work</p>
+    <h2>From idea to live ad</h2>
+    <div class="grid g5" style="margin-top:26px">
+      <div class="card step"><span class="n">01</span><h3>Research</h3><p>Reviews, comments, forums and competitor ads in the Meta Ad Library.</p></div>
+      <div class="card step"><span class="n">02</span><h3>Angles</h3><p>Personas and micro-personas, awareness level, the belief to shift and the mechanism.</p></div>
+      <div class="card step"><span class="n">03</span><h3>Brief</h3><p>3–5 hooks, full script, visuals, on-screen text and specs, ready for editors and creators.</p></div>
+      <div class="card step"><span class="n">04</span><h3>Test</h3><p>One variable at a time. Hook rate, hold rate, CTR and CPA decide.</p></div>
+      <div class="card step"><span class="n">05</span><h3>Iterate</h3><p>Kill losers fast, log why, and spin winners into new hooks, formats and personas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <p class="kicker">Ad breakdowns</p>
+    <h2>Winning ads, studied line by line</h2>
+    <p class="lead">Each card shows the ad, the strategy behind it, and its <strong>invisible structure</strong>: what every single line is doing in the viewer's head, reduced to a skeleton I can model in new ads.</p>
+    <div class="filters" id="filters"></div>
+    <div id="ads"></div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <p class="kicker">Media buying results</p>
+    <h2>Campaigns I ran</h2>
+    <p class="lead">Accounts I managed as a media buyer. Under NDA, I can't share most of my US work, so these are Brazilian projects I'm allowed to show.</p>
+    <div class="grid g3" style="margin-top:26px">
+      <div class="card res">
+        <h3>ManClub</h3><p class="when">Media Buyer · Sep 2024 – Oct 2024 · 2 mos</p><p>DTC brand · Men's personal care and grooming.</p>
+        <div class="meta"><div>ROAS<b>2.5–3.0</b></div><div>Brand revenue / yr<b>$900K</b></div></div>
+        <p>Meta, Google, YouTube, TikTok and Taboola ads.</p>
+        <a href="https://drive.google.com/drive/folders/1TrFzEVZznpLdtB5cu5Nm_VermPfo-6vv" target="_blank" rel="noopener">See winning ads →</a>
+      </div>
+      <div class="card res">
+        <h3>Idebrasil · Rodrigo Ribas</h3><p class="when">Media Buyer · Jan 2024 – Aug 2024 · 8 mos</p><p>Launch · Mentor for small business owners in Santa Catarina.</p>
+        <div class="meta"><div>ROAS<b>50–77</b></div><div>Revenue / yr<b>$1.2M</b></div></div>
+        <p>Facebook Ads.</p>
+        <a href="https://drive.google.com/drive/folders/1EPmflo9MrD8M4CFMedae2qgniNH08cZs" target="_blank" rel="noopener">See winning ads →</a>
+      </div>
+      <div class="card res">
+        <h3>Elida Dias</h3><p class="when">Media Buyer · Jan 2025 – Mar 2025 · 3 mos</p><p>Info product · Businesswoman and mentor for digital producers.</p>
+        <div class="meta"><div>ROAS<b>1.8–2.3</b></div><div>Revenue / yr<b>$720K</b></div></div>
+        <p>Facebook Ads.</p>
+        <a href="https://drive.google.com/drive/folders/1r9rbO2cUzBH6LZDu7OvInRSMrCoHb3I" target="_blank" rel="noopener">See winning ads →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="kicker">Let's talk</p>
+    <h2>Let's create more winning ads</h2>
+    <div class="btns">
+      <a class="btn primary" href="mailto:webertholiveira07@gmail.com">Email</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/weberth-oliveira/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://wa.me/5531985759690" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn ghost" href="https://x.com/webertholiveir" target="_blank" rel="noopener">X</a>
+      <a class="btn ghost" href="https://drive.google.com/file/d/1t79H5Mtcux2dwe1daIZoEQ5dEIKbtdC0/view" target="_blank" rel="noopener">Resume</a>
+    </div>
+  </div>
+</section>
+
+<footer>Weberth Oliveira · Creative Strategy Portfolio</footer>
+
+<script>
+const ADS = [
+{
+  id:"wl", niche:"Weight loss", tags:["Weight loss","Menopause","Women 50+"],
+  title:"The Signal That Switched Off",
+  sub:"Long-form UGC testimonial (~5:40) that pre-sells a doctor's free video",
+  video:"videos/ad-wl.mp4", poster:"videos/poster-wl.jpg",
+  facts:{
+    "Hook":"Two voices open the ad: \"Can someone explain to me how their arms look like this at 60?\" / \"My flabby arms accidentally firmed up at 52 when I tried this.\"",
+    "Persona":"Women 50+ after menopause who lost their shape (\"bat wings\", no waist) while doing everything right.",
+    "Awareness":"Problem-aware and skeptical: they've already tried workouts, yoga, walking, protein and creatine.",
+    "Angle":"Absolution: it was never about eating less or trying harder. A muscle \"signal\" switched off.",
+    "Mechanism":"Estrogen drop → \"anabolic resistance\": muscle can't use protein (\"the door is closed\"), so it empties out and metabolism drops. A \"backdoor\" in the morning switches it back on.",
+    "Proof":"Before/after photos, 3-month timeline, an OB-GYN with stacked credentials (bestselling author, TED Talk), a vivid personal win (tank top at the granddaughter's game).",
+    "Format":"Selfie-style UGC confession with before/after pictures.",
+    "CTA":"Soft CTA to a free, short video from the doctor: \"You've got nothing to lose except those bat wings when you wave.\""
+  },
+  why:["It makes you want to watch||A woman asks how someone's arms can look so strong at 60. Another says hers got firm \"by accident\". You want to know what happened, so you keep watching.", "It tells you it's not your fault||She explains that after menopause, the body stops rebuilding muscle. That's why the gym and protein shakes didn't work. The viewer stops feeling guilty and starts feeling hope.", "It makes the next step feel easy||She never sells a product. She just says a doctor made a short, free video about it. Free and short means there's nothing to lose, so clicking feels safe."],
+
+
+  tests:["Same idea, new style||Explain the same \"your muscle stopped listening\" idea with a cartoon or a doctor on camera, and see if more people watch.", "Same style, new problem||Keep the same before-and-after story, but talk about belly fat or feeling tired instead of arms.", "Same idea, new person||Tell the story from her daughter's or husband's eyes, someone who noticed she stopped wearing short sleeves."],
+
+
+  lines:[
+    ["Can someone explain to me how their arms look like this at 60?","Opens with a curious question from a viewer, calls out women around 60, and shows a result before anything else."],
+    ["My flabby arms accidentally firmed up at 52 when I tried this.","Answers with a surprising result. \"Accidentally\" makes it feel easy, and \"this\" opens curiosity."],
+    ["If your arms look like this, your belly looks like this, or your whole body just went soft like this, I want you to see these pictures of me because nothing was working until I learned this.","Qualifies the audience by their visible problem, promises a before/after and hints at a discovery."],
+    ["So this was me just 3 months ago, and this is me now.","Puts visual proof up front and sets a believable timeline."],
+    ["And I know everyone talks about menopause weight, but for me it wasn't really about the scale.","Separates the story from the usual weight-loss talk and reframes the problem."],
+    ["It was watching my arms turn to jelly and my whole shape just disappear, like the muscle underneath melted overnight.","Describes the pain in vivid everyday words and plants the \"muscle\" idea early."],
+    ["And getting it back feels like getting me back because until I learned what I'm about to share with you in the next 30 seconds, I was pulling on cardigans in 90-degree heat so nobody would see my upper arms.","Turns the result into identity (\"getting me back\"), promises a fast reveal and shows hidden shame."],
+    ["And it wasn't just the bat wings.","Expands the problem beyond one body part."],
+    ["My waist vanished.","Adds a second pain in a short, punchy line."],
+    ["My whole silhouette turned into a block.","Paints a picture of the lost shape."],
+    ["I went from wearing fitted tops without thinking to looking 6 months pregnant in everything I owned while doing everything I was supposed to be doing.","Before/after contrast plus embarrassment, and absolution: she was doing everything right."],
+    ["And it got to the point where I'd tried the toning workouts, the yoga, the walking, the protein shakes, had my hormones checked, my thyroid checked, and still watched my body go softer every single month.","Lists the failed solutions the viewer has also tried, builds identification and makes the problem feel unsolvable."],
+    ["So let me explain what I found, because not only did this explain why the walking and the yoga didn't work, but also why all the protein shakes and creatine in the world were never going to be enough on their own.","Promises an explanation, discredits the common solutions and keeps curiosity open."],
+    ["And I don't take credit for discovering this because I came across a post on Reddit from a board-certified OB-GYN, Dr. Jamie Seaman, who linked to a study about what actually happens to women's muscles after menopause that went like this.","Brings in a doctor and a \"study\" for authority. Reddit makes it feel like an organic discovery, not an ad."],
+    ["So she said estrogen does a lot more than regulate cycles and mood because it actually keeps the muscle cells switched on, like an activation signal that tells the muscle to absorb protein and rebuild itself after normal daily wear and tear.","Starts the mechanism with a simple metaphor: a switch."],
+    ["So when estrogen drops after menopause, that signal starts to shut down and the muscle cells become resistant to rebuilding.","Ties the problem to menopause, something the viewer couldn't control."],
+    ["And she called this anabolic resistance.","Gives the mechanism a scientific name so it feels real."],
+    ["And it means even if the protein is there, the cells can't use it.","Explains why the protein advice failed."],
+    ["The door is basically closed.","Simplifies the mechanism into an easy image."],
+    ["And at the same time this is happening, the muscle that's already there is still breaking down because the body is still using it for fuel, still wearing it down every day.","Raises the stakes: it gets worse every day."],
+    ["It's just not replacing what it uses anymore.","Keeps the mechanism simple to understand."],
+    ["So now you've got muscle breaking down on one side and nothing rebuilding on the other, and that's when the arms go soft.","Connects the mechanism directly to the visible pain."],
+    ["Not because you gained fat, but because the muscle underneath is emptying out and the skin has nothing to hold onto anymore.","Absolves the viewer: it's not fat and it's not lack of effort."],
+    ["And I didn't realize these two are connected, but as the muscle shrinks, the metabolism drops because muscle is what burns calories at rest.","Links the mechanism to a slower metabolism."],
+    ["So now the body is burning less, storing more, and the fat that does accumulate goes straight to the places you notice most: the belly, the arms, the hips, because those areas are the most sensitive to the hormonal shift.","Explains why fat goes to the problem areas, so more viewers recognize themselves."],
+    ["And because the body is losing muscle, it panics.","Dramatizes the body's reaction."],
+    ["It thinks it's wasting away.","Keeps the \"survival\" story going."],
+    ["So it holds on to everything, water, fat, calories, as a survival response, which explained the puffiness in my face and the bloating that would come out of nowhere.","Explains extra symptoms (puffiness, bloating) to widen identification."],
+    ["And I'm reading this thinking, okay, so that's why the walking and the protein didn't work.","The narrator has the \"aha\" moment for the viewer."],
+    ["Because even if I was feeding the muscle, nothing was actually switching it back on.","Repeats why the common solution fails."],
+    ["The signal to rebuild was broken.","Restates the real cause in one line."],
+    ["And no amount of protein or creatine fixes a broken signal.","Discredits the common solutions one last time."],
+    ["So obviously, I asked her, how do you actually switch it back on?","Asks the question the viewer is thinking and turns to the solution."],
+    ["And she said the research shows there are ways to wake the muscle cells back up even without estrogen, that the signal to rebuild doesn't have to come from hormones.","Brings hope and removes a fear: no hormones needed."],
+    ["There's basically a backdoor.","Creates curiosity with a simple, intriguing image."],
+    ["And for most women, it starts with something simple you add to your morning, not a workout, not a protein shake, just a specific thing most women have never been told about.","Teases the solution as easy, new and different from what failed, without revealing it."],
+    ["And I asked why I'd never heard of this, why no doctor or trainer had ever mentioned it.","Raises the objection \"if it works, why haven't I heard of it?\""],
+    ["And she said because most of the muscle advice out there was researched on men or on younger women whose cells are still switched on.","Answers the objection with a believable reason."],
+    ["So when a postmenopausal woman says her arms went soft, she gets told to eat more protein and do some light weights, and that advice was never built for a body where the muscle has stopped listening.","Reinforces \"it's not your fault\" and validates frustration with doctors and trainers."],
+    ["It's like turning the volume up on a radio that's unplugged.","A memorable metaphor that makes the mechanism stick."],
+    ["She'd actually made a short video explaining the whole thing, the full science behind why the muscle stops responding, and the specific thing to add to your morning that helps switch it back on.","Introduces the next step: the video is where the answer is."],
+    ["And she's not some wellness influencer.","Separates the source from untrustworthy influencers."],
+    ["She's a board-certified OB-GYN, a bestselling author.","Stacks authority credentials."],
+    ["She's done a TED Talk on this.","Adds one more layer of authority."],
+    ["So I actually trusted what she was saying.","Models trust for the viewer."],
+    ["So I watched it thinking, honestly, I've tried enough things to know this could be another dead end.","Voices the viewer's skepticism to defuse it."],
+    ["But the science made sense, and it was the first time someone actually explained why my body stopped responding instead of just telling me to try harder.","Overcomes the skepticism and repeats the absolution."],
+    ["And the video was free.","Removes the cost objection to clicking."],
+    ["So what did I have to lose?","Lowers the risk of the next step."],
+    ["And that was 3 months ago.","Brings the timeline back."],
+    ["This is what I looked like when I started, and this is me now.","Repeats the visual proof."],
+    ["The bat wings that had me reaching for cardigans in the middle of summer are actually tightening up.","Shows the result against the exact pain from the opening."],
+    ["My arms have shape again, not because I lost weight, but because the muscle is finally filling back in underneath.","Ties the result back to the mechanism."],
+    ["The belly that made me look pregnant in every fitted top has pulled in.","Second result matched to the second pain."],
+    ["And I don't know if it's the muscle coming back or just feeling like myself again, but I have energy I haven't had in years.","Expands benefits beyond looks. The humble tone feels honest."],
+    ["My legs feel stronger on the stairs, and I actually want to get dressed in the morning instead of dreading the mirror.","Everyday wins that make the result real, plus an emotional payoff."],
+    ["I wore a tank top to my granddaughter's soccer game last weekend, first time in 3 years.","A specific emotional moment that proves the change."],
+    ["And I'm sharing this because menopause can be such an overwhelming time with so little direction.","Gives a reason for sharing: helping, not selling."],
+    ["And so many of us are doing everything right and still watching our bodies go soft.","Group identification plus absolution."],
+    ["But knowing what's actually happening inside the body, like what's really going on with the muscle, changes everything because it was never about eating less or trying harder.","Restates the big idea: it's not your fault."],
+    ["It was about a signal that switched off.","Sums up the mechanism in one line."],
+    ["And once you know how to switch it back on, the body starts doing what it was always supposed to do.","Promise and hope."],
+    ["So I'll drop the link to Dr. Jamie's video below.","CTA to the next step of the funnel."],
+    ["It's free. It takes a few minutes. And she explains it better than I ever could.","Removes risk (free, short) and hands off to the authority."],
+    ["You've got nothing to lose except those bat wings when you wave.","Closes with a light joke tied to the main pain and a zero-risk frame."]
+  ],
+  skeleton:["Hook: a viewer's question + a surprising result","Qualifies by visible symptoms","Visual proof + timeline","Reframes: it's not about weight","Vivid pain + hidden shame","Lists the failed solutions","Promises an explanation","Authority discovery (doctor, Reddit, study)","Mechanism: the signal switched off","Why the common solutions fail","Raises the stakes (worse every day, slower metabolism, fat storage)","The \"aha\" moment","Hope: there's a backdoor","Teases a simple morning solution","Handles \"why haven't I heard of this?\"","Memorable metaphor","Introduces the free video","Stacks authority","Defuses skepticism","Results matched to each pain","Emotional proof moment","Reason for sharing","Absolution restated","CTA to the free video","Removes risk + light close"],
+  simple:["Stops the scroll with a question and a surprising result","Qualifies women by visible symptoms and shows proof","Deepens the pain and lists everything that failed","Brings in authority and reveals the hidden cause","Explains why every common solution fails (absolution)","Teases a simple new solution without revealing it","Builds trust in the source and defuses skepticism","Proves results matched to each pain","Sends to the free video with zero risk"],
+  transcript:"tWL"
+},
+{
+  id:"sherek", niche:"Women's health", tags:["Women's health","Sexual & vaginal wellness","UGC"],
+  title:"I Wasn't Broken",
+  sub:"Raw UGC confession (~1:40) for a two-product wellness bundle",
+  video:"videos/ad-sherek.mp4", poster:"videos/poster-sherek.jpg",
+  facts:{
+    "Hook":"She opens by repeating her husband's complaint: \"You never initiate. I want you to want it too. Do you even love me anymore?\"",
+    "Persona":"Women in long-term relationships with low desire who feel guilty and wonder if something is wrong with them.",
+    "Awareness":"Problem-aware, but too embarrassed to look for a solution. Has seen the product buzz online.",
+    "Angle":"Absolution with humor: \"Turns out I wasn't broken.\" The relationship is at stake, but the tone stays light.",
+    "Mechanism":"Light and compliant: one gummy \"supports sexual wellness and healthy blood flow\", the other is a vaginal probiotic for pH and freshness.",
+    "Proof":"Social buzz (\"everybody… talking about this\"), personal result that closes the opening loop, celebrity-founded brand.",
+    "Format":"Selfie-style UGC talking head, casual slang, native to TikTok and Reels.",
+    "CTA":"Bundle cheaper than buying both, rare-sale urgency and \"I'll throw the link down there\", framed as a favor from a friend."
+  },
+  why:["It starts with words many wives have heard||A woman talks straight to the camera. She opens by repeating what her husband used to tell her: \"You never initiate… Do you even love me anymore?\" Many women have heard that at home, so they stop scrolling right away.", "She tells her story like a friend||She explains that for a while she never wanted to be intimate with her husband, jokes about the excuses she used to make, and admits she thought something was wrong with her. Then she says: \"Turns out I wasn't broken.\" Women watching feel understood, not judged.", "She shows how she fixed it||She tells how she tried two wellness gummies she kept seeing online, and now her husband never asks if she loves him anymore. That closes the story she started with. Then she mentions a cheaper bundle that might sell out, so people want to buy now."],
+
+
+  tests:["Same idea, new person||Tell the same story from the husband's side: \"I thought she didn't love me anymore.\"", "Same style, new moment||Keep the same honest, funny talk, but for new moms or women going through menopause.", "Same idea, new opening||Act out the couple's argument as a short scene first, then cut to her talking, and see which start works better."],
+
+
+  lines:[
+    ["You never initiate.","She opens by repeating what her husband used to say, a line many women have heard."],
+    ["I want you to want it too.","Shows the partner's pain and raises the emotional stakes."],
+    ["Do you even love me anymore?","Peaks the conflict: the fear of losing the relationship."],
+    ["If you and your man have ever had this conversation, please listen to me for a minute.","Qualifies the viewer directly and asks for attention."],
+    ["My husband and I have been together for 16 years.","Builds credibility as a real, relatable woman."],
+    ["You heard that right, 16 years.","Emphasizes the long relationship (this isn't a new-couple problem)."],
+    ["We met in 6th grade.","A personal detail that makes the story feel real."],
+    ["There was a period of time I never wanted to go to pound town, okay?","Names the problem with humor and slang, lowering embarrassment."],
+    ["Like, if he wanted anything past 9 PM, yeah, I was suddenly exhausted, had a huge migraine, needed to wake up early.","Lists familiar excuses so the viewer recognizes herself."],
+    ["Like, literally, you name it, I thought of it.","Reinforces identification with humor."],
+    ["After a while, I genuinely started thinking there was something wrong with me.","Reveals the hidden fear and guilt behind the problem."],
+    ["I mean, to the point where I was like, am I gay?","Exaggerated, funny doubt that shows how confusing it felt."],
+    ["Because there's absolutely no way that I love that man that much, yet I never wanted him touching me.","Names the contradiction many women feel."],
+    ["Turns out I wasn't broken.","The turning point and the absolution: it's not her fault."],
+    ["I had already seen everybody and their ex-freaking wife talking about this like Lemme bedroom bundle situation, so I figured why not?","Introduces the product through social buzz, not a hard sell."],
+    ["What do I have to lose, you know?","Lowers the risk of trying."],
+    ["Comes with Lemme Play and Lemme Purr.","Presents what's in the bundle."],
+    ["Lemme Play supports sexual wellness and healthy blood flow, and Lemme Purr is a vaginal probiotic gummy, so it's going to help with your vaginal wellness, your pH and freshness.","Explains the mechanism simply, in compliant \"supports\" language."],
+    ["Plus it smells and it tastes like pineapple.","Adds a sensory benefit in a playful way."],
+    ["If you know, you know.","An inside joke that builds closeness with the viewer."],
+    ["Listen, I wasn't expecting some like magical overnight transformation, okay?","Sets realistic expectations, which makes the result more believable."],
+    ["But after taking them consistently, now I understand why people won't shut up about this shit.","Shows the result and reinforces the social proof."],
+    ["Let's just say my husband stopped asking me if I loved him anymore because I showed him daily, sometimes multiple times a day.","Closes the loop from the opening argument, with humor."],
+    ["The craziest part, I paid full price for both of these individually and now they put them in a freaking bundle for way cheaper.","Presents the offer as a deal."],
+    ["Like, of course, my love.","Casual reaction that keeps the ad feeling native."],
+    ["And y'all know Kourtney Kardashian is stingy as hell when it comes to these sales.","Celebrity association plus urgency: sales are rare."],
+    ["If it's still available when you're watching this, I'll go ahead and throw the link down there somewhere because I would have loved if somebody would have put me onto this shit sooner.","Scarcity plus a CTA framed as a favor from a friend."]
+  ],
+  skeleton:["Repeats the husband's complaint","Qualifies the viewer","Builds relatable credibility","Names the problem with humor","Familiar excuses","Hidden fear and guilt","Absolution: \"I wasn't broken\"","Product introduced through social buzz","Low-risk trial","Product + simple mechanism","Sensory bonus + humor","Realistic expectations","Result that closes the opening loop","Bundle offer","Rare-sale urgency","Friendly CTA with scarcity"],
+  simple:["Opens inside a painful, familiar moment","Qualifies and builds trust as \"a friend like you\"","Names the problem with humor and removes shame","Turns the story: \"I wasn't broken\"","Introduces the product through social buzz, not a pitch","Proves it worked by closing the opening loop","Offer, urgency and a friendly CTA"],
+  transcript:"tSherek"
+},
+{
+  id:"skin", niche:"Skincare", tags:["Skincare","Anti-aging","Women 60+"],
+  title:"60 Seconds Before Bed",
+  sub:"Skit + testimonial (~2:40) that sends traffic to a doctor's ranking advertorial",
+  video:"videos/ad-skin.mp4", poster:"videos/poster-skin.jpg",
+  facts:{
+    "Hook":"A stranger moment: \"Sorry, I don't think we've met before. I'm Karen.\" / \"Karen, it's me.\" Her old friend doesn't recognize her.",
+    "Persona":"Women 60–70+ who have spent thousands on creams and feel invisible as they age.",
+    "Awareness":"Solution-aware and burned: they've tried expensive department store creams.",
+    "Angle":"\"You're throwing your money at the wrong things\", plus a hidden-gem brand that beat the $300 cream.",
+    "Mechanism":"A doctor tested 50+ brands for 18 months and ranked the top 5. The #1 is an unknown, cheap brand (never named in the ad).",
+    "Proof":"Other people's reactions (friends, a waitress, a sister, the husband's golf club), age 71 with no procedures, a week-by-week timeline.",
+    "Format":"Short recognition skits followed by a sit-down testimonial.",
+    "CTA":"\"Tap below to see which brand took the top spot\": a curiosity click to a ranking advertorial."
+  },
+  why:["You see the result in other people's faces||Old friends don't recognize her because she looks so young. Watching people react is more convincing than her saying \"my skin looks great\".", "It tells you why your creams didn't work||A 71-year-old woman says she wasted thousands on expensive creams. Then a doctor tested 50 brands, and the best one was cheap and unknown. It's not your fault, you just bought the wrong things.", "It keeps a secret until the end||It's only \"60 seconds before bed\", which sounds easy. But the video never says the brand's name. The only way to find out is to click the link."],
+
+
+  tests:["Same style, new problem||Keep the \"friends don't recognize her\" scenes, but about dark spots or a saggy neck instead of wrinkles.", "Same idea, new person||Talk to a 50-year-old who's just starting to see lines, not someone who already gave up.", "Same idea, new scene||A grandkid asks \"Grandma, are you wearing makeup?\", or a skin doctor reacts to the ranking, so the brand isn't stuck with just one kind of video."],
+
+
+  lines:[
+    ["Sorry, I don't think we've met before. I'm Karen.","Pattern interrupt: an awkward stranger moment that creates confusion."],
+    ["Karen, it's me. No, it's me.","Reveals they're old friends: she changed so much she's unrecognizable."],
+    ["We haven't seen each other in what, 2 years? You look… you look like you're aging in reverse.","A third-party reaction shows the result and gives it a time frame."],
+    ["What happened?","Asks the viewer's question out loud."],
+    ["Nothing dramatic, just something small I started doing at night.","Teases an easy solution without revealing it."],
+    ["That's not something small, that's a different face.","Exaggerates the result through another person's reaction."],
+    ["60 seconds before bed, I promise that's all it is.","Promises minimal effort with a specific number."],
+    ["Is that Sarah? That's not Sarah. Sarah's our age. That's Sarah!","A second recognition scene repeats the same proof pattern."],
+    ["What is she doing? How can her skin look so youthful?","Voices the viewer's desire and curiosity."],
+    ["60 seconds before bed. That's all it is.","Repeats the easy-ritual promise so it sticks."],
+    ["Sorry, can I ask what foundation you're wearing? Foundation? Your skin looks amazing. I was trying to work out what it was.","A third scene: the compliment suggests makeup, so the result looks natural."],
+    ["I'm not wearing any foundation. You're not? No, just a little mascara. Seriously?","Proves it's her real skin, not makeup."],
+    ["Then what do you use on your skin?","Builds curiosity again."],
+    ["Here we go again.","Implies she gets asked all the time: social proof."],
+    ["Does everyone ask you this? Quite a lot lately.","Confirms the social proof."],
+    ["So what's the secret? Just a simple 60-second ritual I do before bed.","Keeps the secret hidden and repeats how easy it is."],
+    ["A waitress stopped me at dinner to ask what foundation I was wearing.","A new narrator starts with a stranger's compliment."],
+    ["The funny thing was, I wasn't wearing any.","Proves the result is natural."],
+    ["I'm 71, and I've never had a single thing done.","Qualifies the age and removes the \"she had surgery\" objection."],
+    ["I'm still kind of stunned about it, honestly.","Adds emotional authenticity."],
+    ["That's actually why I'm sitting here. I had to tell someone.","Gives a reason for sharing: helping, not selling."],
+    ["So 6 months ago, I'd basically given up.","Shows the \"before\" state and starts a timeline."],
+    ["Tired, gray, every line showing.","Vivid pain for identification."],
+    ["I'd thrown thousands at department store creams that did absolutely nothing, and my skin just kept looking older every year.","Discredits the common solution and points to wasted money."],
+    ["Then my friend Sarah, she works alongside a skin doctor.","Brings in an insider connection (borrowed authority)."],
+    ["She sat me down and she said, Helen, you're throwing your money at the wrong things.","Reframes: it's not you, it's the products."],
+    ["The women who actually look 10 years younger? They're not using any of that stuff.","Discredits mainstream products and raises desire."],
+    ["And then she sends me this report her doctor had just put out.","Introduces the report, the next step of the funnel."],
+    ["He'd spent 18 months testing more than 50 skincare brands on his own patients, and he'd ranked the 5 that were actually reducing wrinkles.","Uses authority, research and effort to make the ranking feel credible."],
+    ["And what stopped me? The number one?","Builds curiosity about the winner."],
+    ["It wasn't the $300 cream at the department store.","Discredits the expensive option."],
+    ["It wasn't the one every celebrity is suddenly promoting.","Discredits the hyped option."],
+    ["It was a brand I'd never even heard of, and it cost a fraction of what I'd been wasting.","Hidden-gem curiosity plus a price advantage."],
+    ["I tried it anyway.","Shows a low-risk action."],
+    ["First week, nothing. I'm thinking, here we go again.","Sets realistic expectations and voices skepticism, which makes it believable."],
+    ["But by the third week, something, something stopped me in the mirror.","The turning point, with a timeline."],
+    ["The deep lines around my mouth had softened. My skin actually looked alive.","A specific, visible result."],
+    ["6 weeks in, my sister cornered me at a family dinner and asked outright if I'd had work done. I hadn't.","More third-party proof."],
+    ["And then a month after that, my husband started getting teased at his golf club because people thought he was dating a younger woman.","Funny, emotional social proof that raises desire."],
+    ["I'm actually a year older than him.","A punchline that amplifies the result."],
+    ["So I'm linking the full report below.","CTA to the advertorial."],
+    ["The 5 brands are ranked, the doctor breaks down exactly why the number 1 took the top spot.","Explains what they'll get and keeps the curiosity."],
+    ["Honestly, I still catch myself in mirrors. I just… I can't quite believe this is my face.","Final emotional proof."],
+    ["Tap below to see which brand took the top spot.","CTA driven by curiosity: the brand is never named."]
+  ],
+  skeleton:["Confusing stranger scene","Recognition reveals the transformation","Easy-ritual tease (60 seconds)","Repeated social-proof scenes","Natural result (no makeup)","Curiosity: what's the secret?","Testimonial: a stranger's compliment","Age + no procedures","Reason for sharing","\"Before\" state","Expensive creams failed","Insider authority","Reframe: wrong products","Doctor's ranking report","Discredits expensive and celebrity options","Unknown, cheap #1","Realistic timeline","Results + third-party proof","Emotional punchline","CTA to the ranking (curiosity)"],
+  simple:["Shows the result through other people's shocked reactions","Teases an easy 60-second ritual without naming it","A real woman confirms: natural, 71, no procedures","Discredits expensive creams and celebrity hype","Borrows authority from a doctor's ranking","Proves results with a timeline and third-party reactions","Sends to the ranking with an open curiosity loop"],
+  transcript:"tSkin"
+}
+];
+
+const TRANSCRIPTS = {
+tWL:`Speaker A: Can someone explain to me how their arms look like this at 60?
+Speaker B: My flabby arms accidentally firmed up at 52 when I tried this.
+Speaker A: If your arms look like this, your belly looks like this, or your whole body just went soft like this, I want you to see these pictures of me because nothing was working until I learned this. So this was me just 3 months ago, and this is me now. And I know everyone talks about menopause weight, but for me it wasn't really about the scale. It was watching my arms turn to jelly and my whole shape just disappear, like the muscle underneath melted overnight. And getting it back feels like getting me back because until I learned what I'm about to share with you in the next 30 seconds, I was pulling on cardigans in 90-degree heat so nobody would see my upper arms. And it wasn't just the bat wings. My waist vanished. My whole silhouette turned into a block. I went from wearing fitted tops without thinking to looking 6 months pregnant in everything I owned while doing everything I was supposed to be doing. And it got to the point where I'd tried the toning workouts, the yoga, the walking, the protein shakes, had my hormones checked, my thyroid checked, and still watched my body go softer every single month. So let me explain what I found, because not only did this explain why the walking and the yoga didn't work, but also why all the protein shakes and creatine in the world were never going to be enough on their own. And I don't take credit for discovering this because I came across a post on Reddit from a board-certified OB-GYN, Dr. Jamie Seaman, who linked to a study about what actually happens to women's muscles after menopause that went like this. So she said estrogen does a lot more than regulate cycles and mood because it actually keeps the muscle cells switched on, like an activation signal that tells the muscle to absorb protein and rebuild itself after normal daily wear and tear. So when estrogen drops after menopause, that signal starts to shut down and the muscle cells become resistant to rebuilding. And she called this anabolic resistance. And it means even if the protein is there, the cells can't use it. The door is basically closed. And at the same time this is happening, the muscle that's already there is still breaking down because the body is still using it for fuel, still wearing it down every day. It's just not replacing what it uses anymore. So now you've got muscle breaking down on one side and nothing rebuilding on the other, and that's when the arms go soft. Not because you gained fat, but because the muscle underneath is emptying out and the skin has nothing to hold onto anymore. And I didn't realize these two are connected, but as the muscle shrinks, the metabolism drops because muscle is what burns calories at rest. So now the body is burning less, storing more, and the fat that does accumulate goes straight to the places you notice most: the belly, the arms, the hips, because those areas are the most sensitive to the hormonal shift. And because the body is losing muscle, it panics. It thinks it's wasting away. So it holds on to everything, water, fat, calories, as a survival response, which explained the puffiness in my face and the bloating that would come out of nowhere. And I'm reading this thinking, okay, so that's why the walking and the protein didn't work. Because even if I was feeding the muscle, nothing was actually switching it back on. The signal to rebuild was broken. And no amount of protein or creatine fixes a broken signal. So obviously, I asked her, how do you actually switch it back on? And she said the research shows there are ways to wake the muscle cells back up even without estrogen, that the signal to rebuild doesn't have to come from hormones. There's basically a backdoor. And for most women, it starts with something simple you add to your morning, not a workout, not a protein shake, just a specific thing most women have never been told about. And I asked why I'd never heard of this, why no doctor or trainer had ever mentioned it. And she said because most of the muscle advice out there was researched on men or on younger women whose cells are still switched on. So when a postmenopausal woman says her arms went soft, she gets told to eat more protein and do some light weights, and that advice was never built for a body where the muscle has stopped listening. It's like turning the volume up on a radio that's unplugged. She'd actually made a short video explaining the whole thing, the full science behind why the muscle stops responding, and the specific thing to add to your morning that helps switch it back on. And she's not some wellness influencer. She's a board-certified OB-GYN, a bestselling author. She's done a TED Talk on this. So I actually trusted what she was saying. So I watched it thinking, honestly, I've tried enough things to know this could be another dead end. But the science made sense, and it was the first time someone actually explained why my body stopped responding instead of just telling me to try harder. And the video was free. So what did I have to lose? And that was 3 months ago. This is what I looked like when I started, and this is me now. The bat wings that had me reaching for cardigans in the middle of summer are actually tightening up. My arms have shape again, not because I lost weight, but because the muscle is finally filling back in underneath. The belly that made me look pregnant in every fitted top has pulled in. And I don't know if it's the muscle coming back or just feeling like myself again, but I have energy I haven't had in years. My legs feel stronger on the stairs, and I actually want to get dressed in the morning instead of dreading the mirror. I wore a tank top to my granddaughter's soccer game last weekend, first time in 3 years. And I'm sharing this because menopause can be such an overwhelming time with so little direction. And so many of us are doing everything right and still watching our bodies go soft. But knowing what's actually happening inside the body, like what's really going on with the muscle, changes everything because it was never about eating less or trying harder. It was about a signal that switched off. And once you know how to switch it back on, the body starts doing what it was always supposed to do. So I'll drop the link to Dr. Jamie's video below. It's free. It takes a few minutes, and she explains it better than I ever could. You've got nothing to lose except those bat wings when you wave.`,
+tSherek:`You never initiate. I want you to want it too. Do you even love me anymore? If you and your man have ever had this conversation, please listen to me for a minute. My husband and I have been together for 16 years. You heard that right, 16 years. We met in 6th grade. There was a period of time I never wanted to go to pound town, okay? Like, if he wanted anything past 9 PM, yeah, I was suddenly exhausted, had a huge migraine, needed to wake up early. Like, literally, you name it, I thought of it. After a while, I genuinely started thinking there was something wrong with me. I mean, to the point where I was like, am I gay? Because there's absolutely no way that I love that man that much, yet I never wanted him touching me. Turns out I wasn't broken. I had already seen everybody and their ex-freaking wife talking about this like Lemme bedroom bundle situation, so I figured why not? What do I have to lose, you know? Comes with Lemme Play and Lemme Purr. Lemme Play supports sexual wellness and healthy blood flow, and Lemme Purr is a vaginal probiotic gummy, so it's going to help with your vaginal wellness, your pH and freshness. Plus it smells and it tastes like pineapple. If you know, you know. Listen, I wasn't expecting some like magical overnight transformation, okay? But after taking them consistently, now I understand why people won't shut up about this shit. Let's just say my husband stopped asking me if I loved him anymore because I showed him daily, sometimes multiple times a day. The craziest part, I paid full price for both of these individually and now they put them in a freaking bundle for way cheaper. Like, of course, my love. And y'all know Kourtney Kardashian is stingy as hell when it comes to these sales. If it's still available when you're watching this, I'll go ahead and throw the link down there somewhere because I would have loved if somebody would have put me onto this shit sooner.`,
+tSkin:`Speaker A: Sorry, I don't think we've met before. I'm Karen. Karen, it's me. No, it's me. We haven't seen each other in what, 2 years? You look, you look like you're aging in reverse. What happened? Nothing dramatic, just something small I started doing at night. That's not something small, that's a different face. 60 seconds before bed, I promise that's all it is. Is that Sarah? That's not Sarah. Sarah's our age. That's Sarah! What is she doing? How can her skin look so youthful? 60 seconds before bed. That's all it is. Sorry, can I ask what foundation you're wearing? Foundation? Your skin looks amazing. I was trying to work out what it was. I'm not wearing any foundation. You're not? No, just a little mascara. Seriously? Then what do you use on your skin?
+Speaker B: Here we go again.
+Speaker A: Does everyone ask you this? Quite a lot lately. So what's the secret? Just a simple 60-second ritual I do before bed.
+Speaker C: A waitress stopped me at dinner to ask what foundation I was wearing. The funny thing was, I wasn't wearing any. I'm 71, and I've never had a single thing done. I'm still kind of stunned about it, honestly. That's actually why I'm sitting here. I had to tell someone. So 6 months ago, I'd basically given up. Tired, gray, every line showing. I'd thrown thousands at department store creams that did absolutely nothing, and my skin just kept looking older every year. Then my friend Sarah, she works alongside a skin doctor. She sat me down and she said, Helen, you're throwing your money at the wrong things. The women who actually look 10 years younger? They're not using any of that stuff. And then she sends me this report her doctor had just put out. He'd spent 18 months testing more than 50 skincare brands on his own patients, and he'd ranked the 5 that were actually reducing wrinkles. And what stopped me? The number one? It wasn't the $300 cream at the department store. It wasn't the one every celebrity is suddenly promoting. It was a brand I'd never even heard of, and it cost a fraction of what I'd been wasting. I tried it anyway. First week, nothing. I'm thinking, here we go again. But by the third week, something, something stopped me in the mirror. The deep lines around my mouth had softened. My skin actually looked alive. 6 weeks in, my sister cornered me at a family dinner and asked outright if I'd had work done. I hadn't. And then a month after that, my husband started getting teased at his golf club because people thought he was dating a younger woman. I'm actually a year older than him. So I'm linking the full report below. The 5 brands are ranked, the doctor breaks down exactly why the number 1 took the top spot. Honestly, I still catch myself in mirrors. I just, I can't quite believe this is my face. Tap below to see which brand took the top spot.`
+};
+
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+
+const bullet = w=>{const [h,b]=w.split("||");return `<li><strong>${esc(h)}:</strong> ${esc(b)}</li>`;};
+
+function renderAd(a){
+  const facts = Object.entries(a.facts).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");
+  const lines = a.lines.map(([q,f])=>`<div class="line"><q>"${esc(q)}"</q><div class="fn">${esc(f)}</div></div>`).join("");
+  const skel = a.skeleton.map(s=>`<span>${esc(s)}</span>`).join("<i>↓</i>");
+  const simple = a.simple.map(s=>`<li>${esc(s)}</li>`).join("");
+  return `
+  <article class="ad" data-niche="${a.niche}">
+    <div><video controls playsinline preload="metadata" poster="${a.poster}" src="${a.video}"></video></div>
+    <div>
+      <div class="tags">${a.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
+      <h3>${esc(a.title)}</h3>
+      <p class="sub">${esc(a.sub)}</p>
+      <div class="tabs">
+        <button class="tab on" data-p="s">Strategy</button>
+        <button class="tab" data-p="i">Invisible structure</button>
+        <button class="tab" data-p="t">Transcript</button>
+      </div>
+      <div class="pane on" data-p="s">
+        <dl class="facts">${facts}</dl>
+        <div class="why"><h4>Why it works</h4><ul>${a.why.map(bullet).join("")}</ul>
+        <h4>What I'd test next</h4><ul>${a.tests.map(bullet).join("")}</ul></div>
+      </div>
+      <div class="pane" data-p="i">
+        <h4>Simplified structure</h4>
+        <ol class="simple">${simple}</ol>
+        <details><summary>Full skeleton (${a.skeleton.length} moves)</summary><div class="skel">${skel}</div></details>
+        <details><summary>Line by line: what each sentence does (${a.lines.length} lines)</summary><div class="lines">${lines}</div></details>
+      </div>
+      <div class="pane" data-p="t"><div class="transcript">${a.lines.map(([q])=>`<p>${esc(q)}</p>`).join("")}</div></div>
+    </div>
+  </article>`;
+}
+
+const adsEl = document.getElementById("ads");
+adsEl.innerHTML = ADS.map(renderAd).join("");
+
+const niches = ["All", ...ADS.map(a=>a.niche)];
+const fEl = document.getElementById("filters");
+fEl.innerHTML = niches.map((n,i)=>`<button class="chip ${i?"":"on"}" data-n="${n}">${n}</button>`).join("");
+fEl.addEventListener("click",e=>{
+  const b=e.target.closest(".chip"); if(!b) return;
+  fEl.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b));
+  document.querySelectorAll(".ad").forEach(a=>{
+    a.style.display = (b.dataset.n==="All"||a.dataset.niche===b.dataset.n) ? "" : "none";
+  });
+});
+
+adsEl.addEventListener("click",e=>{
+  const t=e.target.closest(".tab"); if(!t) return;
+  const card=t.closest(".ad");
+  card.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===t));
+  card.querySelectorAll(".pane").forEach(p=>p.classList.toggle("on",p.dataset.p===t.dataset.p));
+});
+
+</script>
+</body>
+</html>
